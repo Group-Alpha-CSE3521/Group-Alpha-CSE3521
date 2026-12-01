@@ -133,7 +133,7 @@ def show_performance():
             ):
                 value = report.get(key)
                 row[heading] = "—" if value is None else (
-                    f"{value:.4g} s" if key == "training_seconds" else f"{value:.2%}"
+                    f"{value:.2f} s" if key == "training_seconds" else f"{value:.2%}"
                 )
             rows.append(row)
         st.dataframe(rows, hide_index=True, width="stretch")
@@ -149,8 +149,8 @@ def show_performance():
             for name, report in metrics.items():
                 if report.get("source"):
                     st.markdown(f"**{name}** · {report['source']}")
-            st.caption("The BiLSTM time covers the training and validation loop. "
-                       "Training times for the two TF-IDF exports could not be verified.")
+            st.caption("The TF-IDF timings cover classifier fitting. "
+                       "The BiLSTM timing covers the training and validation loop.")
     except (OSError, ValueError, TypeError):
         LOGGER.exception("Cannot display evaluation report")
         st.error("The evaluation report could not be read. Check report/model_metrics.json.")

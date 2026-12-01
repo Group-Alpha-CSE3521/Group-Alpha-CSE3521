@@ -14,7 +14,8 @@
         7203
       ]
     ],
-    "source": "Merged model export scored on the seed-42 held-out test split (9,264 reviews)."
+    "source": "Merged model export scored on the seed-42 held-out test split (9,264 reviews). Training time comes from the Naive Bayes notebook.",
+    "training_seconds": 0.0673
   },
   "Logistic Regression": {
     "accuracy": 0.874892055267703,
@@ -31,7 +32,8 @@
         6937
       ]
     ],
-    "source": "Merged model export scored on the seed-42 held-out test split (9,264 reviews)."
+    "source": "Merged model export scored on the seed-42 held-out test split (9,264 reviews). Training time comes from the Logistic Regression notebook.",
+    "training_seconds": 3.0507
   },
   "BiLSTM": {
     "accuracy": 0.8982081174438687,
